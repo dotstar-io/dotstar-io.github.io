@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/theme.ts","./src/vite-env.d.ts","./src/components/colormodebutton.tsx","./src/components/header.tsx","./src/components/passwordgate.tsx","./src/components/repocard.tsx","./src/data/repos.ts","./src/hooks/usecolormode.ts"],"version":"5.9.3"}
